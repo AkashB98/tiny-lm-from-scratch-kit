@@ -1,0 +1,93 @@
+{
+  "ablation": {
+    "h16_n200": {
+      "hidden_dim": 16,
+      "train_perplexity": 2.444027,
+      "train_sentences": 200,
+      "val_perplexity": 3.211785
+    },
+    "h16_n2000": {
+      "hidden_dim": 16,
+      "train_perplexity": 2.710519,
+      "train_sentences": 2000,
+      "val_perplexity": 2.855322
+    },
+    "h64_n200": {
+      "hidden_dim": 64,
+      "train_perplexity": 2.295004,
+      "train_sentences": 200,
+      "val_perplexity": 3.675861
+    },
+    "h64_n2000": {
+      "hidden_dim": 64,
+      "train_perplexity": 2.674086,
+      "train_sentences": 2000,
+      "val_perplexity": 2.921444
+    }
+  },
+  "bigram_val_perplexity": 3.593762,
+  "checks": {
+    "bigram_beats_unigram": true,
+    "model_beats_bigram": true,
+    "model_beats_unigram": true,
+    "model_within_25pct_of_floor": true,
+    "small_corpus_overfits": true
+  },
+  "context": 4,
+  "enumerated_sentences": 1944,
+  "floor_entropy_nats": 1.018818,
+  "floor_perplexity": 2.769918,
+  "main_model": {
+    "embed_dim": 16,
+    "epochs": 60,
+    "hidden_dim": 64,
+    "param_count": 7643,
+    "train_perplexity": 2.732394,
+    "train_sentences": 2000,
+    "val_perplexity": 2.883217
+  },
+  "sampling": {
+    "t0.7": {
+      "examples": [
+        "a bird glides slowly flower outside",
+        "this cat runs gently ball outside",
+        "a fox rests slowly leaf inside"
+      ],
+      "temperature": 0.7,
+      "total": 60,
+      "unique_sentences": 54,
+      "valid_sentences": 60
+    },
+    "t1.0": {
+      "examples": [
+        "the dog jumps quickly ball outside",
+        "this cat sleeps gently stick inside",
+        "a cat sleeps slowly stick outside"
+      ],
+      "temperature": 1.0,
+      "total": 60,
+      "unique_sentences": 53,
+      "valid_sentences": 59
+    },
+    "t1.3": {
+      "examples": [
+        "a cat jumps quickly stick outside",
+        "a dog runs slowly stick outside",
+        "the fox hunts quickly stone outside"
+      ],
+      "temperature": 1.3,
+      "total": 60,
+      "unique_sentences": 59,
+      "valid_sentences": 58
+    }
+  },
+  "sentence_len": 7,
+  "small_corpus_overfit": {
+    "gap": 1.380857,
+    "ratio": 1.60168,
+    "train_perplexity": 2.295004,
+    "val_perplexity": 3.675861
+  },
+  "unigram_val_perplexity": 30.226642,
+  "vocab_size": 43
+}
